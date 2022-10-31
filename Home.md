@@ -1,10 +1,10 @@
-# Welkom bij mijn wiki!
+# Welcome to my wiki!
 
-Hier houd ik per week bij wat ik gedaan heb.
+This is were I keep track of what I have down for this course.
 
 ## Codepen
 
-Zie [hier](https://github.com/LinaParren/tech-track-22-23/wiki/Codepen) de live code voor de opdrachten per week.
+View [here](https://github.com/LinaParren/tech-track-22-23/wiki/Codepen) the live code for the assignments, per week.
 
 ## Week 1
 
