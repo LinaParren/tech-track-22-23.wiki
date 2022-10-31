@@ -1,0 +1,25 @@
+These are the resources that I used for my work, per week.
+
+## Week 1:
+
+### Change given data
+https://stackoverflow.com/questions/2332811/capitalize-words-in-string
+https://stackoverflow.com/questions/70254284/sort-object-by-category-and-name
+https://stackoverflow.com/questions/1018750/how-to-convert-object-array-to-string-array-in-java
+https://stackoverflow.com/questions/43176067/javascript-object-list-take-a-name-and-a-list-then-return-list-of-all-names-et
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in
+https://www.freecodecamp.org/news/how-to-capitalize-words-in-javascript/
+https://www.freecodecamp.org/news/how-to-iterate-over-objects-in-javascript/
+https://flexiple.com/javascript/javascript-capitalize-first-letter/
+
+
+### SVG
+https://www.w3schools.com/cssref/func_radial-gradient.php
+https://stackoverflow.com/questions/28128491/svg-center-text-in-circlehttps://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateTransform
+https://developer.mozilla.org/fr/docs/Web/CSS/transform-function/rotate
+https://developer.mozilla.org/en-US/docs/Web/CSS/image-orientation
+
+
+## Week 2
