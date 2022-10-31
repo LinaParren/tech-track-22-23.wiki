@@ -1,9 +1,9 @@
 # Lina's wiki
 
-## https://github.com/LinaParren/tech-track-22-23/wiki/
+## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Lina's_wiki>Lina's wiki</a>
 
-## https://github.com/LinaParren/tech-track-22-23/wiki/Codepen
+## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Codepen>Codepen</a>
 
 ##
 
-## https://github.com/LinaParren/tech-track-22-23/wiki/resources
+## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/resources<Resources</a>
