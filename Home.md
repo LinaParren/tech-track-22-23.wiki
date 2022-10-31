@@ -3,4 +3,4 @@ Welkom bij mijn wiki!
 Hier houd ik per week bij wat ik gedaan heb. 
 
 Codepen <br>
-Zie hier de live code voor de opdrachten per week.
+Zie [hier](https://github.com/LinaParren/tech-track-22-23/wiki/Codepen) de live code voor de opdrachten per week.
