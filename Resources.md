@@ -21,5 +21,6 @@ https://stackoverflow.com/questions/28128491/svg-center-text-in-circlehttps://de
 https://developer.mozilla.org/fr/docs/Web/CSS/transform-function/rotate
 https://developer.mozilla.org/en-US/docs/Web/CSS/image-orientation
 
+<br>
 
 ## Week 2
