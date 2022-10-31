@@ -1,9 +1,9 @@
 Week 1
 
 Maandag
-Dinsdag
-Woensdag
-Donderdag
+Dinsdag: https://codepen.io/LinaCMD/pen/wvXvVyJ
+Woensdag: https://codepen.io/LinaCMD/pen/wvXBKZa
+Donderdag: https://codepen.io/LinaCMD/pen/ZERGXGj
 Vrijdag
 
 ----------
