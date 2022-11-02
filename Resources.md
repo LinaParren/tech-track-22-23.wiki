@@ -27,3 +27,4 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/image-orientation
 
 ### Import dataset to JS
 https://bobbyhadz.com/blog/javascript-import-json-file#import-a-json-file-in-nodejs
+https://api.jquery.com/jQuery.getJSON/
