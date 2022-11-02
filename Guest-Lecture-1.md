@@ -43,13 +43,13 @@ sales team goes to work -> data discovery <br>
 
 <br>
 
-**_titel_**
+**_titel_** <br>
 Python + SQL <br>
 (also: Bash, Terraform, JS) <br>
 
 <br>
 
-**DEPT** <br>
+**1. DEPT** <br>
 
 **Extract load transform (ELT)** <br>
 * retrieve data from source
@@ -58,7 +58,7 @@ Python + SQL <br>
 
 <br>
 
-**Data Warehouse** <br>
+**2. Data Warehouse** <br>
 
 **Data warehouse / data lake** <br>
 Data warehousing are platforms optimised for ingesting, transforming and exporting (large) datasets <br>
@@ -67,7 +67,15 @@ In practice: <br>
 * you use one or the other
 * you have combined setup
 
-**Activation/application** <br>
+<br>
 
+**3. Activation/application** <br>
+
+<br>
+
+**Business Intelligence** <br>
+01 Marketing KPI's <br>
+02 Operational KPI's <br>
+03 Measurement KPI's <br>
 
 
