@@ -1,4 +1,4 @@
-Clarify - 
+**Clarify** 
 
 <br>
 
@@ -27,7 +27,7 @@ Wij werken met een **combinatie** van
    ga aan de slag met de datavisualisatie en schrijf de tekst die straks te zien zal zijn
 4. **Visueel ontwerp** <br>
    werk de datavisualisatie uit in de gekozen stijl, dit is de uiteindelijke versie
-5. **Development** <br>
+5. **Interactive development** <br>
    zet het ontwerp om in front end code
 
 <br>
@@ -38,6 +38,16 @@ Wij werken met een **combinatie** van
 > * 🔒 framing 
 > * 🔍 focus
 
+<br> 
 
+**Docker**
+* consistent
+* draait overal
+* zelfde output
 
+<br>
 
+**Markdown**
+* niet cms 
+* klant kan editen
+* simpel
