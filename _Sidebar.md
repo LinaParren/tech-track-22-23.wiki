@@ -10,6 +10,6 @@
 
 ## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture">Guest lectures</a>
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-1">Guest lecture 1</a>
-### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-2">Guest lectures 2</a>
+### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-2">Guest lecture 2</a>
 
 ## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/resources">Resources</a>
