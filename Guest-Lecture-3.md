@@ -1,5 +1,3 @@
-https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-2
-
 # Roos - NOSop3
 
 <br>
