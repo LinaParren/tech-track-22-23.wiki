@@ -40,3 +40,10 @@ https://leafletjs.com/examples/geojson/
 https://leafletjs.com/reference.html#polygon
 
 zoeken met: https://www.google.com/search?client=safari&rls=en&q=loop+over+object+keys&ie=UTF-8&oe=UTF-8#bsht=CgRmYnNtEh8IBDABEAAYEToVbG9vcCBvdmVyIG9iamVjdCBrZXlz
+
+<br>
+
+## Week 4
+
+### foreach
+https://stackoverflow.com/questions/54130575/php-include-another-file-loop-over-array-and-run-function-for-each-record
