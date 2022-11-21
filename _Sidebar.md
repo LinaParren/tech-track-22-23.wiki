@@ -6,6 +6,8 @@
 
 ## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/week2">Week 2</a>
 
+## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/week4">Week 4</a>
+
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/ideas_dataset">Ideas for a suitable dataset</a>
 
 ## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture">Guest lectures</a>
