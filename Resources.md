@@ -47,3 +47,10 @@ zoeken met: https://www.google.com/search?client=safari&rls=en&q=loop+over+objec
 
 ### foreach
 https://stackoverflow.com/questions/54130575/php-include-another-file-loop-over-array-and-run-function-for-each-record
+
+<br>
+
+## Week 5
+
+### .....
+https://github.com/cenuno/shiny/blob/master/Interactive_UI/Dynamic_Legend/server.R
