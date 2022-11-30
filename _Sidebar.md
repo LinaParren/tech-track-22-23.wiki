@@ -16,8 +16,8 @@
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Week 6">Week 6</a>
 
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture">Guest lectures</a>
-#### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-1">Guest lecture 1</a>
-#### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-2">Guest lecture 2</a>
+####    <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-1">Guest lecture 1</a>
+####   <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-2">Guest lecture 2</a>
 #### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-3">Guest lecture 3</a>
 
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/resources">Resources</a>
