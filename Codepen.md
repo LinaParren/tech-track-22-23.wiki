@@ -1,57 +1,17 @@
 Week 1
 
-Maandag: <br>
-Dinsdag: https://codepen.io/LinaCMD/pen/wvXvVyJ <br>
-Woensdag: https://codepen.io/LinaCMD/pen/wvXBKZa <br>
-Donderdag: https://codepen.io/LinaCMD/pen/ZERGXGj<br> 
-Vrijdag: <br>
-
-----------
-
-Week 2
-
-Maandag: <br>
-Dinsdag: <br>
-Woensdag: <br>
-Donderdag: <br>
-Vrijdag: <br>
+Sort data: https://codepen.io/LinaCMD/pen/wvXvVyJ <br>
+SVG: https://codepen.io/LinaCMD/pen/wvXBKZa <br>
+Make table + sort data: https://codepen.io/LinaCMD/pen/ZERGXGj<br> 
 
 ----------
 
 Week 3
 
-Maandag: <br>
-Dinsdag: <br>
-Woensdag: <br>
-Donderdag: <br>
-Vrijdag: <br>
+Chart: https://codepen.io/LinaCMD/pen/PoabqNB
 
 ----------
 
 Week 4
 
-Maandag: <br>
-Dinsdag: <br>
-Woensdag: <br>
-Donderdag: <br>
-Vrijdag: <br>
-
-----------
-
-Week 5
-
-Maandag: <br>
-Dinsdag: <br>
-Woensdag: <br>
-Donderdag: <br>
-Vrijdag: <br>
-
-----------
-
-Week 6
-
-Maandag: <br>
-Dinsdag: <br>
-Woensdag: <br>
-Donderdag: <br>
-Vrijdag: <br>
+Animate SVG: https://codepen.io/LinaCMD/pen/JjZJyjr
