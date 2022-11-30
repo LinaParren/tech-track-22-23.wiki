@@ -1,6 +1,6 @@
 These are the resources that I used for my work, per week.
 
-## Week 1:
+## Week 1
 
 ### Change given data
 https://stackoverflow.com/questions/2332811/capitalize-words-in-string
