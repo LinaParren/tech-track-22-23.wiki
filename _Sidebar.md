@@ -5,7 +5,7 @@
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Week 1">Week 1</a>
 
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Week 2">Week 2</a>
-#### &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LinaParren/tech-track-22-23/wiki/ideas_dataset">Ideas for a suitable dataset</a>
+#### &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LinaParren/tech-track-22-23/wiki/Ideas for a dataset">Ideas for a suitable dataset</a>
 
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Week 3">Week 3</a>
 
