@@ -57,3 +57,11 @@ https://github.com/cenuno/shiny/blob/master/Interactive_UI/Dynamic_Legend/server
 
 ??? https://discourse.psychopy.org/t/how-to-make-polygons-change-color-when-pressed/19282/2
 ??? https://github.com/Kanahiro/Leaflet.Control.Appearance
+
+<br>
+
+## Week 6
+
+### Fill in address/coordinates
+https://docs.mapbox.com/mapbox-gl-js/example/simple-map/
+https://docs.mapbox.com/mapbox-gl-js/example/mapbox-gl-geocoder-accept-coordinates/
