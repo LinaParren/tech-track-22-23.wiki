@@ -1,1 +1,1 @@
-Lina Parren - 50085002 - Information Design - 2022
+Lina Parren | 500858002 | Information Design | September - January 2022
