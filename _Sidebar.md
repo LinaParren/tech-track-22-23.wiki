@@ -2,7 +2,7 @@
 
 ## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Codepen">Codepen</a>
 
-## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/week1">Week 1</a>
+## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Week_1">Week 1</a>
 
 ## <a href="https://github.com/LinaParren/tech-track-22-23/wiki/week2">Week 2</a>
 
