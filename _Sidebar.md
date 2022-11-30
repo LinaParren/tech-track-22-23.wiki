@@ -5,7 +5,7 @@
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Week 1">Week 1</a>
 
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Week 2">Week 2</a>
-#### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/ideas_dataset">Ideas for a suitable dataset</a>
+#### &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LinaParren/tech-track-22-23/wiki/ideas_dataset">Ideas for a suitable dataset</a>
 
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Week 3">Week 3</a>
 
@@ -16,8 +16,8 @@
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Week 6">Week 6</a>
 
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture">Guest lectures</a>
-####    <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-1">Guest lecture 1</a>
-####   <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-2">Guest lecture 2</a>
-#### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-3">Guest lecture 3</a>
+#### &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-1">Guest lecture 1</a>
+#### &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-2">Guest lecture 2</a>
+#### &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LinaParren/tech-track-22-23/wiki/Guest-Lecture-3">Guest lecture 3</a>
 
 ### <a href="https://github.com/LinaParren/tech-track-22-23/wiki/resources">Resources</a>
