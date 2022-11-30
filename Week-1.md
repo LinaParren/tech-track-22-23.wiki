@@ -1,5 +1,3 @@
-## What did I do this week?
-
 ### Assignment
 For this assignment, I need to choose topic and find an adequate dataset which I can use to visualise the data in a clear way. So, the first week was dedicated to finding a topic that I want to make this visualisation about. With that topic, I need to find a dataset that is suited for making a visualisation about it. 
 
