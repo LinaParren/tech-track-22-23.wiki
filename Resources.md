@@ -65,3 +65,14 @@ https://github.com/cenuno/shiny/blob/master/Interactive_UI/Dynamic_Legend/server
 ### Fill in address/coordinates
 https://docs.mapbox.com/mapbox-gl-js/example/simple-map/
 https://docs.mapbox.com/mapbox-gl-js/example/mapbox-gl-geocoder-accept-coordinates/
+
+### Zoom to coordinates
+https://groups.google.com/g/leaflet-js/c/Q9XUc7ArJeI?pli=1
+
+### confirm()
+https://www.includehelp.com/code-snippets/display-alert-message-on-button-click-event.aspx
+
+### scroll
+https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-y
+https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-snap-type
+https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-snap-align
